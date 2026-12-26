@@ -2,7 +2,7 @@
 
 A simple and modern desktop Notes application built with **Python** and **CustomTkinter**.
 
-> ⚠️ **This is Version 0.7 — a functional demo, not the final release.**
+> ⚠️ **This is Version 1.0 — a functional demo, not the final release.**
 >
 > The app currently has some known bugs, and notes are **not permanently saved** when the application is closed. Persistent note storage and several improvements are planned for the next versions.
 
@@ -36,7 +36,7 @@ The application is **functional**, but it is still under development.
 
 There are currently some known bugs and missing features.
 
-### Version 1.1
+### Version 1.0
 ## 💾 Added Save System 
 
 Notes are automatically saved when the application is closed and loaded again when it starts.
